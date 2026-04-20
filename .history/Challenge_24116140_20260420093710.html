@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Challenge_NIM Lengkap Anda</title>
+    <style>
+        /* Gaya tambahan agar tampilan lebih rapi mirip di gambar */
+        table {
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        .header-orange {
+            background-color: #FFA500;
+            text-align: center;
+            font-weight: bold;
+        }
+        td {
+            padding: 5px;
+        }
+        .form-table td {
+            border: none;
+            vertical-align: top;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Challenge_NIM Lengkap</h1>
+
+    <table border="1">
+        <tr>
+            <td colspan="3" class="header-orange">Daftar Buku</td>
+        </tr>
+        <tr>
+            <td rowspan="3">
+                <img src="D:\24.11.614O\p4\Cover Buku.jpg" alt="Web Programming" width="120">
+            </td>
+            <td>judul</td>
+            <td>: Web Programming</td>
+        </tr>
+        <tr>
+            <td>harga</td>
+            <td>: Rp. 245.000,00</td>
+        </tr>
+        <tr>
+            <td>pengarang</td>
+            <td>: John Dean</td>
+        </tr>
+    </table>
+
+    <p><b>Isilah formulir dibawah ini</b></p>
+
+    <form>
+        <table class="form-table">
+            <tr>
+                <td>Nama:</td>
+                <td><input type="text" value="Nama Kamu"></td>
+            </tr>
+            <tr>
+                <td>Password:</td>
+                <td><input type="password"></td>
+            </tr>
+            <tr>
+                <td>Jenis Kelamin:</td>
+                <td>
+                    <input type="radio" name="jk" id="laki" checked> <label for="laki">Laki - Laki</label>
+                    <input type="radio" name="jk" id="perempuan"> <label for="perempuan">Perempuan</label>
+                </td>
+            </tr>
+            <tr>
+                <td>Hobi:</td>
+                <td>
+                    <input type="checkbox" id="baca"> <label for="baca">Membaca Buku</label>
+                    <input type="checkbox" id="tulis" checked> <label for="tulis">Menulis</label>
+                    <input type="checkbox" id="mancing"> <label for="mancing">Memancing</label>
+                </td>
+            </tr>
+            <tr>
+                <td>Asal Kota:</td>
+                <td>
+                    <select>
+                        <option value="Semarang" selected>Semarang</option>
+                        <option value="Jakarta">Jakarta</option>
+                        <option value="Yogyakarta">Yogyakarta</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Komentar Anda:</td>
+                <td>
+                    <textarea cols="30" rows="5">Silahkan katakan isi hati anda</textarea>
+                </td>
+            </tr>
+        </table>
+        <br>
+        <button type="submit">Mulai Proses!</button>
+    </form>
+
+</body>
+</html>
