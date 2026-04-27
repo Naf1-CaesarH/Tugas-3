@@ -1,0 +1,98 @@
+/* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* Header Image */
+.header-banner img {
+    width: 100%;
+    display: block;
+}
+
+/* Hint a: Navigation menggunakan Flexbox */
+nav {
+    background-color: #999;
+    display: flex;
+    justify-content: flex-end; /* Menu rapat kanan */
+    padding: 10px 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hint b: Layout dua kolom menggunakan Flexbox */
+.container {
+    display: flex;
+    min-height: 400px;
+}
+
+/* Kolom Biodata (Kiri) */
+.biodata {
+    background-color: #a2d2d2; /* Warna teal/hijau kebiruan */
+    flex: 1; /* Proporsi lebih kecil */
+    padding: 20px;
+}
+
+.biodata img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 2px solid white;
+    margin-bottom: 15px;
+}
+
+.bio-text {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* Kolom Pengalaman Kerja (Kanan) */
+.pengalaman {
+    background-color: white;
+    flex: 2; /* Proporsi lebih lebar */
+    padding: 20px;
+}
+
+/* Tabel di dalam Pengalaman Kerja */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+    font-size: 13px;
+}
+
+th {
+    background-color: #a2d2d2;
+}
+
+/* Footer */
+footer {
+    background-color: #999;
+    color: #333;
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+}
