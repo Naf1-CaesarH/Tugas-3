@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Menggunakan Tailwind Play CDN sesuai Panduan Modul 4 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Challenge_20112020</title>
+</head>
+<body class="bg-white font-sans antialiased">
+
+    <!-- BAGIAN JUDUL -->
+    <header class="py-12">
+        <h1 class="text-5xl font-bold text-blue-600 text-center italic tracking-tight">
+            Tailwind CSS
+        </h1>
+    </header>
+
+    <!-- BAGIAN HERO IMAGE (KARTU GAMBAR) -->
+    <main class="container mx-auto px-4 mb-16">
+        <div class="flex justify-center">
+            <div class="max-w-3xl">
+                <!-- shadow-2xl dan rounded-2xl untuk efek melayang dan sudut tumpul -->
+                <img src="D:\24.11.614O\tailwind\aizen.jpg" alt="Mobile Development" 
+                     class="rounded-2xl shadow-[0_35px_60px_-15px_rgba(0,0,0,0.3)] border border-gray-100 w-full h-auto">
+            </div>
+        </div>
+    </main>
+
+    <!-- BAGIAN BANNER DENGAN BACKGROUND FOTO & OVERLAY[cite: 1] -->
+    <!-- Ganti 'background-banner.jpg' dengan file fotomu[cite: 1] -->
+    <section class="relative w-full py-20 px-6 bg-[url'D:\24.11.614O\tailwind\bnnr.jpg'] bg-cover bg-center bg-no-repeat">
+        
+        <!-- Layer Gradasi Overlay: Menjaga teks tetap putih dan kontras[cite: 1] -->
+        <!-- opacity 80% (blue-600/80) agar foto background tetap terlihat[cite: 1] -->
+        <div class="absolute inset-0 bg-gradient-to-r from-blue-600/90 to-indigo-800/85"></div>
+
+        <!-- Konten Teks Banner[cite: 1] -->
+        <div class="max-w-6xl mx-auto relative z-10">
+            <p class="text-white text-center text-base md:text-lg leading-relaxed font-light italic">
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ab dolorum deleniti incidunt? 
+                Dolores nisl mollitia iure voluptate distinctio, doloremque asperiores ducimus odit minima, 
+                quo explicabo ab. Nisi praesentium voluptates quae molestiae corporis maiores, deleniti 
+                distinguitur magni consequuntur debitis possimus unde laudantium molestias odio architecto 
+                voluptatibus. Voluptatibus, tempore quam itaque ullam aut alias sequi. Exercitationem 
+                delectus esse velit quas quos quod dolores impedit quia, consectetur totam eligendi 
+                sapiente atque repudiandae![cite: 1]
+            </p>
+        </div>
+    </section>
+
+    <!-- BAGIAN FOOTER TEKS[cite: 1] -->
+    <footer class="max-w-5xl mx-auto py-12 px-8">
+        <p class="text-gray-500 text-center text-sm leading-snug">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero alias, quisquam facere quae, 
+            error qui voluptas esse eveniet dolorum omnis exercitationem impedit eligendi rerum eum 
+            reiciendis nemo ipsum! Nemo sint vero dolorem quos eligendi accusamus eos assumenda neque 
+            eum rerum perferendis consectetur, molestias veritatis sapiente deserunt quasi natus 
+            voluptatum aliquam![cite: 1]
+        </p>
+    </footer>
+
+</body>
+</html>

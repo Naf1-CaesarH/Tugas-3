@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Menggunakan Play CDN Tailwind CSS sesuai modul -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Challenge_20112020</title>
+</head>
+<body class="bg-white">
+
+    <!-- 1. Header: Biru, Tebal, Miring -->
+    <header class="mt-10 mb-6">
+        <h1 class="text-5xl font-bold text-blue-600 text-center italic tracking-tight">
+            Tailwind CSS
+        </h1>
+    </header>
+
+    <!-- 2. Hero Image: Centered dengan Shadow Tebal -->
+    <div class="flex justify-center mb-12">
+        <div class="max-w-3xl px-4">
+            <!-- Shadow-2xl memberikan efek melayang yang kuat seperti di contoh -->
+            <img src="D:\24.11.614O\tailwind\aizen.jpg" alt="Mobile Development" 
+                 class="rounded-2xl shadow-[0_20px_50px_rgba(8,_112,_184,_0.7)] border border-gray-200">
+        </div>
+    </div>
+
+<!-- Gunakan 'relative' agar overlay bisa menutupi section ini secara penuh -->
+<section class="w-full relative py-16 px-6 bg-[url('nama-file-foto-kamu.jpg')] bg-cover bg-center bg-no-repeat">
+    
+    <!-- Layer Overlay: Memberikan gradasi warna di atas foto agar teks putih kontras dan terbaca -->
+    <div class="absolute inset-0 bg-gradient-to-r from-blue-600/80 to-purple-700/80"></div>
+
+    <!-- Konten Teks: Gunakan 'relative z-10' agar teks berada di atas layer overlay -->
+    <div class="max-w-6xl mx-auto relative z-10">
+        <p class="text-white text-center text-sm md:text-base leading-relaxed font-medium">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ab dolorum deleniti incidunt? 
+            Dolores nisl mollitia iure voluptate distinctio, doloremque asperiores ducimus odit minima, 
+            quo explicabo ab. Nisi praesentium voluptates quae molestiae corporis maiores, deleniti 
+            distinctio magni consequuntur debitis possimus unde laudantium molestias odio architecto 
+            voluptatibus.
+        </p>
+    </div>
+</section>
+
+    <!-- 4. Footer Text: Abu-abu dan Rata Tengah[cite: 1] -->
+    <footer class="max-w-4xl mx-auto py-10 px-6">
+        <p class="text-gray-500 text-center text-sm leading-snug">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero alias, quisquam facere quae, error qui voluptas esse eveniet dolorum omnis exercitationem impedit eligendi rerum eum reiciendis nemo ipsum! Nemo sint vero dolorem quos eligendi accusamus eos assumenda neque eum rerum perferendis consectetur, molestias veritatis sapiente deserunt quasi natus voluptatum aliquam![cite: 1]
+        </p>
+    </footer>
+
+</body>
+</html>
